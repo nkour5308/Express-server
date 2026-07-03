@@ -5,13 +5,10 @@ const logger = require("./middleware/logger");
 const app = express();
 const PORT = 3000;
 
-// Inbuilt Middleware
 app.use(express.json());
 
-// Third Party Middleware
 app.use(morgan("dev"));
 
-// Custom Middleware
 app.use(logger);
 
 // Home Route
